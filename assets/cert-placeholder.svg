@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="20" fill="#0b1020" opacity="0.08"/>
+  <rect x="24" y="24" width="752" height="512" rx="16" fill="#ffffff" stroke="#CBD5E1" stroke-width="2"/>
+  <g fill="#64748B">
+    <text x="50%" y="45%" text-anchor="middle" font-size="28" font-family="Segoe UI, Roboto, Arial">Certificate Image</text>
+    <text x="50%" y="55%" text-anchor="middle" font-size="16" font-family="Segoe UI, Roboto, Arial">Image not found • using placeholder</text>
+  </g>
+</svg>
+
